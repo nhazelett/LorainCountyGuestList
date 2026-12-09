@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T17:02:50.783009Z",
-  "total": 4379,
+  "last_updated": "2026-12-09T02:39:33.408291Z",
+  "total": 4382,
   "bookings": [
     {
       "booking_id": "222d0aed58d9",
@@ -29543,7 +29543,7 @@
         "1C52H1E9"
       ],
       "subject_number": "548880",
-      "scraped_at": "2026-12-08T17:02:38.857729Z"
+      "scraped_at": "2026-12-09T02:39:18.619160Z"
     },
     {
       "booking_id": "6bb2e6639b9d",
@@ -35199,8 +35199,8 @@
       "height": "5' 10\"",
       "weight": "145.0 lbs",
       "address": "WELLINGTON, Ohio 44090",
-      "in_custody": "",
-      "housing_facility": "",
+      "in_custody": "Yes",
+      "housing_facility": "Lorain County Jail",
       "booking_date": "9/23/2020 11:07 AM",
       "booking_date_raw": "9/23/2020 11:07 AM",
       "release_date": "9/23/2020 12:13 PM",
@@ -35210,6 +35210,24 @@
       "total_bond": "$0.00",
       "total_bail": "$0.00",
       "charges": [
+        {
+          "number": "2",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 6:24 PM",
+          "docket_number": "26CR000951",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 6:21 PM",
+          "docket_number": "25CR113382",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
         {
           "number": "2",
           "description": "Drug Paraphernalia",
@@ -35276,6 +35294,11 @@
       ],
       "bonds": [
         {
+          "bond_number": "2026-00011612",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
           "bond_number": "2026-00006498",
           "bond_type": "Personal",
           "bond_amount": "$0.00"
@@ -35297,6 +35320,7 @@
         }
       ],
       "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWNV?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52NWK1?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52ICU5?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52BWPN?type=Detail",
@@ -35304,6 +35328,7 @@
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C5176MS?type=Detail"
       ],
       "photo_ids": [
+        "1C52RWNV",
         "1C52NWK1",
         "1C52ICU5",
         "1C52BWPN",
@@ -35311,7 +35336,7 @@
         "1C5176MS"
       ],
       "subject_number": "524043",
-      "scraped_at": "2026-07-05T23:36:54.850552Z"
+      "scraped_at": "2026-12-09T02:39:13.243846Z"
     },
     {
       "booking_id": "2af68956c6cd",
@@ -44694,8 +44719,8 @@
       "height": "5' 4\"",
       "weight": "135.0 lbs",
       "address": "LORAIN, Ohio 44052",
-      "in_custody": "Yes",
-      "housing_facility": "Lorain County Jail",
+      "in_custody": "",
+      "housing_facility": "",
       "booking_date": "9/18/2024 1:28 PM",
       "booking_date_raw": "9/18/2024 1:28 PM",
       "release_date": "9/18/2024 1:43 PM",
@@ -44745,7 +44770,7 @@
         "1C52834Q"
       ],
       "subject_number": "33342",
-      "scraped_at": "2026-12-08T17:02:31.865040Z"
+      "scraped_at": "2026-12-09T02:39:14.687757Z"
     },
     {
       "booking_id": "d793a23c5847",
@@ -67032,7 +67057,7 @@
         "1C52OV7Q"
       ],
       "subject_number": "23953",
-      "scraped_at": "2026-12-08T17:02:28.272597Z"
+      "scraped_at": "2026-12-09T02:39:11.060111Z"
     },
     {
       "booking_id": "56749536a72e",
@@ -124365,6 +124390,114 @@
       "scraped_at": "2026-10-27T22:31:04.134712Z"
     },
     {
+      "booking_id": "0f6aead905ed",
+      "inmate_id": "-628846",
+      "name": "DUNLAP, BRUCE F",
+      "dob": "11/30/1962",
+      "age": "64",
+      "gender": "Male",
+      "race": "Black/African American",
+      "height": "5' 9\"",
+      "weight": "170.0 lbs",
+      "address": "ELYRIA, Ohio 44035",
+      "in_custody": "Yes",
+      "housing_facility": "Lorain County Jail",
+      "booking_date": "8/14/2022 7:28 AM",
+      "booking_date_raw": "8/14/2022 7:28 AM",
+      "release_date": "8/16/2022 9:00 PM",
+      "booking_origin": "Elyria Police Department",
+      "prisoner_type": "New Arrest",
+      "classification": "",
+      "total_bond": "$0.00",
+      "total_bail": "$0.00",
+      "charges": [
+        {
+          "number": "2",
+          "description": "Drug Paraphernalia",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:05 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Possession of Controlled Substance",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:05 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Assault Simple",
+          "counts": "1",
+          "offense_date": "8/14/2022 7:31 AM",
+          "docket_number": "22CRB02152",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Domestic Violence",
+          "counts": "1",
+          "offense_date": "8/14/2022 7:31 AM",
+          "docket_number": "22CRB02152",
+          "crime_class": "",
+          "arresting_agency": ""
+        }
+      ],
+      "bonds": [
+        {
+          "bond_number": "2026-00011619",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2026-00011620",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2022-00007810",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$2,500.00"
+        },
+        {
+          "bond_number": "2022-00007836",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$1,000.00"
+        }
+      ],
+      "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51OEUN?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKP?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKN?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKT?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKY?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKX?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKM?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKO?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKL?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06QKS?type=Detail"
+      ],
+      "photo_ids": [
+        "1C51OEUN",
+        "SHR06QKP",
+        "SHR06QKN",
+        "SHR06QKT",
+        "SHR06QKY",
+        "SHR06QKX",
+        "SHR06QKM",
+        "SHR06QKO",
+        "SHR06QKL",
+        "SHR06QKS"
+      ],
+      "subject_number": "4996",
+      "scraped_at": "2026-12-09T02:39:06.512295Z"
+    },
+    {
       "booking_id": "8fff89d0300b",
       "inmate_id": "-634070",
       "name": "HARTWICK, BRIAN JL",
@@ -145936,7 +146069,7 @@
         "1C52NZ4J"
       ],
       "subject_number": "552246",
-      "scraped_at": "2026-12-08T17:02:29.714014Z"
+      "scraped_at": "2026-12-09T02:39:13.972673Z"
     },
     {
       "booking_id": "f2ccd454d5a8",
@@ -153397,7 +153530,7 @@
         "1C51T1EZ"
       ],
       "subject_number": "518355",
-      "scraped_at": "2026-12-08T17:02:22.229952Z"
+      "scraped_at": "2026-12-09T02:39:04.205265Z"
     },
     {
       "booking_id": "f54b642e0d55",
@@ -176526,14 +176659,14 @@
     {
       "booking_id": "9cfdbe7695f8",
       "inmate_id": "-666835",
-      "name": "SCHOOLCRAFT, BRANDON JOSEPH",
+      "name": "SCHOOLCRAFT, BRANDON J",
       "dob": "07/23/1984",
       "age": "42",
       "gender": "Male",
       "race": "White",
       "height": "6' 0\"",
-      "weight": "245.0 lbs",
-      "address": "ELYRIA, Ohio 44035",
+      "weight": "228.0 lbs",
+      "address": "LORAIN, Ohio 44055",
       "in_custody": "Yes",
       "housing_facility": "Lorain County Jail",
       "booking_date": "7/20/2018 9:35 AM",
@@ -176591,31 +176724,31 @@
         }
       ],
       "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWH7?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51JV40?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50NI1F?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VEE?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VED?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VEH?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VEJ?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VEA?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VEI?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VEG?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VEA?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07VEC?type=Detail"
       ],
       "photo_ids": [
+        "1C52RWH7",
         "1C51JV40",
         "1C50NI1F",
         "SHR07VEE",
         "SHR07VED",
         "SHR07VEH",
         "SHR07VEJ",
-        "SHR07VEA",
         "SHR07VEI",
-        "SHR07VEG",
+        "SHR07VEA",
         "SHR07VEC"
       ],
       "subject_number": "49368",
-      "scraped_at": "2026-12-08T17:02:45.149252Z"
+      "scraped_at": "2026-12-09T02:39:25.489821Z"
     },
     {
       "booking_id": "875a8e55f2b3",
@@ -195002,7 +195135,7 @@
         "SHR099EQ"
       ],
       "subject_number": "110600",
-      "scraped_at": "2026-12-08T17:02:40.508567Z"
+      "scraped_at": "2026-12-09T02:39:19.356935Z"
     },
     {
       "booking_id": "af02a654d9c5",
@@ -201412,6 +201545,15 @@
       "total_bail": "$0.00",
       "charges": [
         {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 4:53 PM",
+          "docket_number": "26CR000294",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
           "number": "3",
           "description": "Criminal Damaging",
           "counts": "1",
@@ -201486,6 +201628,11 @@
       ],
       "bonds": [
         {
+          "bond_number": "2026-00011610",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
           "bond_number": "2026-00007450",
           "bond_type": "None",
           "bond_amount": "$0.00"
@@ -201497,15 +201644,17 @@
         }
       ],
       "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWLV?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52ONTB?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52NAQG?type=Detail"
       ],
       "photo_ids": [
+        "1C52RWLV",
         "1C52ONTB",
         "1C52NAQG"
       ],
       "subject_number": "551949",
-      "scraped_at": "2026-08-02T23:15:31.552589Z"
+      "scraped_at": "2026-12-09T02:39:30.110558Z"
     },
     {
       "booking_id": "5d136105c332",
@@ -215820,7 +215969,7 @@
         "1C51MK7G"
       ],
       "subject_number": "532438",
-      "scraped_at": "2026-12-08T17:02:21.306888Z"
+      "scraped_at": "2026-12-09T02:39:03.318083Z"
     },
     {
       "booking_id": "c4a42a24ad04",
@@ -257606,8 +257755,8 @@
       "height": "5' 5\"",
       "weight": "205.0 lbs",
       "address": "LORAIN, Ohio 44055",
-      "in_custody": "Yes",
-      "housing_facility": "Lorain County Jail",
+      "in_custody": "",
+      "housing_facility": "",
       "booking_date": "6/15/2018 8:10 PM",
       "booking_date_raw": "6/15/2018 8:10 PM",
       "release_date": "6/18/2018 11:27 AM",
@@ -257969,7 +258118,7 @@
         "1C516GTR"
       ],
       "subject_number": "111036",
-      "scraped_at": "2026-12-08T17:02:38.141390Z"
+      "scraped_at": "2026-12-09T02:39:17.857031Z"
     },
     {
       "booking_id": "ac6868b7768b",
@@ -270141,10 +270290,10 @@
       "gender": "Female",
       "race": "White",
       "height": "5' 6\"",
-      "weight": "160.0 lbs",
+      "weight": "150.0 lbs",
       "address": "ELYRIA, Ohio 44035",
-      "in_custody": "",
-      "housing_facility": "",
+      "in_custody": "Yes",
+      "housing_facility": "Lorain County Jail",
       "booking_date": "6/1/2018 8:15 AM",
       "booking_date_raw": "6/1/2018 8:15 AM",
       "release_date": "6/4/2018 7:41 AM",
@@ -270155,19 +270304,10 @@
       "total_bail": "$0.00",
       "charges": [
         {
-          "number": "3",
+          "number": "2",
           "description": "Drug Paraphernalia",
           "counts": "1",
-          "offense_date": "7/26/2026 1:13 AM",
-          "docket_number": "",
-          "crime_class": "",
-          "arresting_agency": ""
-        },
-        {
-          "number": "2",
-          "description": "Possession Drug Abuse Instruments",
-          "counts": "1",
-          "offense_date": "7/26/2026 1:13 AM",
+          "offense_date": "12/8/2026 8:43 PM",
           "docket_number": "",
           "crime_class": "",
           "arresting_agency": ""
@@ -270176,8 +270316,35 @@
           "number": "1",
           "description": "Possession of Controlled Substance",
           "counts": "1",
-          "offense_date": "7/26/2026 1:13 AM",
+          "offense_date": "12/8/2026 8:43 PM",
           "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Drug Paraphernalia",
+          "counts": "1",
+          "offense_date": "7/26/2026 1:13 AM",
+          "docket_number": "26crb02137",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Possession Drug Abuse Instruments",
+          "counts": "1",
+          "offense_date": "7/26/2026 1:13 AM",
+          "docket_number": "26crb02137",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Possession of Controlled Substance",
+          "counts": "1",
+          "offense_date": "7/26/2026 1:13 AM",
+          "docket_number": "26cra02136",
           "crime_class": "",
           "arresting_agency": ""
         },
@@ -270355,6 +270522,16 @@
       ],
       "bonds": [
         {
+          "bond_number": "2026-00011621",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2026-00011622",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$250.00"
+        },
+        {
           "bond_number": "2026-00007335",
           "bond_type": "Cash/Surety",
           "bond_amount": "$1,000.00"
@@ -270405,7 +270582,7 @@
         "1C50YVGO"
       ],
       "subject_number": "68793",
-      "scraped_at": "2026-07-30T23:18:53.766165Z"
+      "scraped_at": "2026-12-09T02:39:01.058398Z"
     },
     {
       "booking_id": "50a17030ed06",
@@ -275702,7 +275879,7 @@
         "1C52MFRM"
       ],
       "subject_number": "548841",
-      "scraped_at": "2026-12-08T17:02:26.820094Z"
+      "scraped_at": "2026-12-09T02:39:08.687214Z"
     },
     {
       "booking_id": "e3358039a24b",
@@ -285228,8 +285405,8 @@
       "height": "5' 4\"",
       "weight": "175.0 lbs",
       "address": "LORAIN, Ohio 44053",
-      "in_custody": "Yes",
-      "housing_facility": "Lorain County Jail",
+      "in_custody": "",
+      "housing_facility": "",
       "booking_date": "5/5/2020 10:39 AM",
       "booking_date_raw": "5/5/2020 10:39 AM",
       "release_date": "5/6/2020 1:05 PM",
@@ -285300,7 +285477,7 @@
         "SHR08RD9"
       ],
       "subject_number": "89682",
-      "scraped_at": "2026-12-08T17:02:46.669127Z"
+      "scraped_at": "2026-12-09T02:39:27.947768Z"
     },
     {
       "booking_id": "dd103336008a",
@@ -328680,7 +328857,7 @@
         "1C50USDG"
       ],
       "subject_number": "83645",
-      "scraped_at": "2026-12-08T17:02:33.444173Z"
+      "scraped_at": "2026-12-09T02:39:15.488756Z"
     },
     {
       "booking_id": "99dba3de4a72",
@@ -333446,7 +333623,7 @@
         "1C51VDYY"
       ],
       "subject_number": "95406",
-      "scraped_at": "2026-12-08T17:02:44.417952Z"
+      "scraped_at": "2026-12-09T02:39:23.934392Z"
     },
     {
       "booking_id": "26f9e7aac0e9",
@@ -342598,23 +342775,50 @@
       "inmate_id": "-639524",
       "name": "JONES, JOYCE A",
       "dob": "09/25/1974",
-      "age": "51",
+      "age": "52",
       "gender": "Female",
       "race": "White",
       "height": "5' 2\"",
       "weight": "150.0 lbs",
-      "address": "ELYRIA, Ohio 44035",
+      "address": "",
       "in_custody": "Yes",
       "housing_facility": "Lorain County Jail",
       "booking_date": "5/1/2026 10:21 AM",
       "booking_date_raw": "5/1/2026 10:21 AM",
-      "release_date": "",
+      "release_date": "5/4/2026 9:35 PM",
       "booking_origin": "Elyria Police Department",
       "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
+      "classification": "",
       "total_bond": "$0.00",
       "total_bail": "$0.00",
       "charges": [
+        {
+          "number": "3",
+          "description": "Drug Paraphernalia",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:03 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Illegal Conveyance Weapons, Drugs, Prohibited Items on Grounds",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:03 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Possession of Controlled Substance",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:03 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
         {
           "number": "2",
           "description": "Drug Paraphernalia",
@@ -342634,33 +342838,49 @@
           "arresting_agency": ""
         }
       ],
-      "bonds": [],
+      "bonds": [
+        {
+          "bond_number": "2026-00011616",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2026-00011617",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2026-00011618",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$250.00"
+        }
+      ],
       "mugshots": [
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52M91E?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07427?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR0741M?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07427?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR0741V?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR0741U?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07426?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07420?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR0741T?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR0741Z?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR0741Y?type=Detail"
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR0741T?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR0741S?type=Detail"
       ],
       "photo_ids": [
         "1C52M91E",
-        "SHR07427",
         "SHR0741M",
+        "SHR07427",
         "SHR0741V",
         "SHR0741U",
         "SHR07426",
         "SHR07420",
-        "SHR0741T",
         "SHR0741Z",
-        "SHR0741Y"
+        "SHR0741T",
+        "SHR0741S"
       ],
       "subject_number": "17400",
-      "scraped_at": "2026-05-04T23:38:38.191823Z"
+      "scraped_at": "2026-12-09T02:39:12.490767Z"
     },
     {
       "booking_id": "ed91b6c39953",
@@ -347827,7 +348047,7 @@
         "1C51DLAI"
       ],
       "subject_number": "91418",
-      "scraped_at": "2026-12-08T17:02:18.598269Z"
+      "scraped_at": "2026-12-09T02:39:01.892500Z"
     },
     {
       "booking_id": "f105275a221f",
@@ -354221,6 +354441,15 @@
       "total_bail": "$0.00",
       "charges": [
         {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 4:12 PM",
+          "docket_number": "26CR001723",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
           "number": "4",
           "description": "Resisting Arrest",
           "counts": "1",
@@ -354277,6 +354506,11 @@
       ],
       "bonds": [
         {
+          "bond_number": "2026-00011609",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
           "bond_number": "2026-00009583",
           "bond_type": "Cash/Surety",
           "bond_amount": "$10,000.00"
@@ -354298,7 +354532,7 @@
         "1C523QNF"
       ],
       "subject_number": "30657",
-      "scraped_at": "2026-10-08T20:47:31.751985Z"
+      "scraped_at": "2026-12-09T02:39:24.675633Z"
     },
     {
       "booking_id": "36acbdfcee6b",
@@ -366743,7 +366977,7 @@
       "weight": "223.0 lbs",
       "address": "PITTSBURG, Pennsylvania",
       "in_custody": "Yes",
-      "housing_facility": "",
+      "housing_facility": "Lorain County Jail",
       "booking_date": "4/27/2017 4:10 AM",
       "booking_date_raw": "4/27/2017 4:10 AM",
       "release_date": "4/27/2017 7:49 PM",
@@ -367006,6 +367240,7 @@
         }
       ],
       "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWI6?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52LESR?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52D92V?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51FNP7?type=Detail",
@@ -367014,10 +367249,10 @@
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50O7V5?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50MSL0?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50H9EU?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50C1LA?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR06MH2?type=Detail"
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50C1LA?type=Detail"
       ],
       "photo_ids": [
+        "1C52RWI6",
         "1C52LESR",
         "1C52D92V",
         "1C51FNP7",
@@ -367026,11 +367261,10 @@
         "1C50O7V5",
         "1C50MSL0",
         "1C50H9EU",
-        "1C50C1LA",
-        "SHR06MH2"
+        "1C50C1LA"
       ],
       "subject_number": "2776",
-      "scraped_at": "2026-12-08T17:02:45.947860Z"
+      "scraped_at": "2026-12-09T02:39:26.409419Z"
     },
     {
       "booking_id": "2b9f8f84a466",
@@ -399501,6 +399735,645 @@
       "scraped_at": "2026-09-10T22:22:57.308654Z"
     },
     {
+      "booking_id": "1a3a8e080115",
+      "inmate_id": "-741135",
+      "name": "STANLEY, COREY JAMES",
+      "dob": "12/16/1994",
+      "age": "31",
+      "gender": "Male",
+      "race": "White",
+      "height": "5' 9\"",
+      "weight": "160.0 lbs",
+      "address": "LORAIN, Ohio 44055",
+      "in_custody": "Yes",
+      "housing_facility": "Lorain County Jail",
+      "booking_date": "4/15/2017 2:28 AM",
+      "booking_date_raw": "4/15/2017 2:28 AM",
+      "release_date": "4/26/2017 10:07 AM",
+      "booking_origin": "OSP ELYRIA",
+      "prisoner_type": "New Arrest",
+      "classification": "",
+      "total_bond": "$0.00",
+      "total_bail": "$0.00",
+      "charges": [
+        {
+          "number": "4",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:52 PM",
+          "docket_number": "23CR111642",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:52 PM",
+          "docket_number": "23CR110059",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:52 PM",
+          "docket_number": "23CR110058",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 8:52 PM",
+          "docket_number": "23CR108745",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "10/26/2024 12:00 AM",
+          "docket_number": "23CR110059",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "10/26/2024 12:00 AM",
+          "docket_number": "23CR110058",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "7",
+          "description": "FICTITIOUS LICENSE PLATES, IDENTIFICATION NUMBER, OR MARKS",
+          "counts": "1",
+          "offense_date": "6/27/2024 6:09 PM",
+          "docket_number": "24TRD01306",
+          "crime_class": "Vermilion PD",
+          "arresting_agency": ""
+        },
+        {
+          "number": "6",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "6/27/2024 1:46 PM",
+          "docket_number": "23CR110059",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "6/27/2024 1:46 PM",
+          "docket_number": "23CR110058",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "Receiving Stolen Property",
+          "counts": "1",
+          "offense_date": "6/27/2024 9:30 AM",
+          "docket_number": "24CRA00128",
+          "crime_class": "Vermilion PD",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Failure to Comply with Order or Signal",
+          "counts": "1",
+          "offense_date": "6/25/2024 6:48 PM",
+          "docket_number": "23TRD02756",
+          "crime_class": "Amherst Police Department",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Obstructing Official Business",
+          "counts": "1",
+          "offense_date": "6/25/2024 6:48 PM",
+          "docket_number": "24CRB00127",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Compliance with Lawful Order of Police Officer / Fleeing",
+          "counts": "1",
+          "offense_date": "6/25/2024 6:48 PM",
+          "docket_number": "24CRB00127",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "6",
+          "description": "Tampering with Evidence",
+          "counts": "1",
+          "offense_date": "11/9/2023 12:15 PM",
+          "docket_number": "23CRA03702",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Domestic Violence",
+          "counts": "1",
+          "offense_date": "11/9/2023 2:17 PM",
+          "docket_number": "23CRB00971",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "Compliance with Lawful Order of Police Officer / Fleeing",
+          "counts": "1",
+          "offense_date": "11/9/2023 10:33 AM",
+          "docket_number": "23TRD02756",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Obstructing Official Business",
+          "counts": "1",
+          "offense_date": "11/9/2023 10:33 AM",
+          "docket_number": "23CRB00427",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Domestic Violence  - Cause Belief of Imminent Physical Harm by Threat or Force",
+          "counts": "1",
+          "offense_date": "11/8/2023 8:49 PM",
+          "docket_number": "23CRB03464",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Failure to Comply with Order or Signal",
+          "counts": "1",
+          "offense_date": "11/8/2023 8:49 PM",
+          "docket_number": "23CRA03510",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Domestic Violence",
+          "counts": "1",
+          "offense_date": "6/9/2023 1:59 PM",
+          "docket_number": "23CRB00971",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Aggravated Menacing",
+          "counts": "1",
+          "offense_date": "6/9/2023 6:13 AM",
+          "docket_number": "23CRB01978",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Domestic Violence",
+          "counts": "1",
+          "offense_date": "5/3/2023 1:04 PM",
+          "docket_number": "23CRB00971",
+          "crime_class": "Lorain Police Department",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "Tampering with Evidence",
+          "counts": "1",
+          "offense_date": "5/2/2023 11:02 PM",
+          "docket_number": "23CRA01487",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Obstructing Official Business",
+          "counts": "1",
+          "offense_date": "5/2/2023 6:43 PM",
+          "docket_number": "23CRB01488",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Endangering Children",
+          "counts": "1",
+          "offense_date": "5/2/2023 6:43 PM",
+          "docket_number": "23CRB01488",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Drug Paraphernalia",
+          "counts": "1",
+          "offense_date": "5/2/2023 6:43 PM",
+          "docket_number": "23CRB01488",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Domestic Violence",
+          "counts": "1",
+          "offense_date": "3/16/2023 12:27 PM",
+          "docket_number": "23CRB00971",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "7",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "5/1/2020 1:47 AM",
+          "docket_number": "17CR097050",
+          "crime_class": "Lorain County Sheriff's Office",
+          "arresting_agency": ""
+        },
+        {
+          "number": "6",
+          "description": "Obstructing Official Business",
+          "counts": "1",
+          "offense_date": "4/30/2020 2:07 PM",
+          "docket_number": "20CRB01523",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Resisting Arrest",
+          "counts": "1",
+          "offense_date": "4/30/2020 2:07 PM",
+          "docket_number": "20CRB01523",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "Theft-All Other",
+          "counts": "1",
+          "offense_date": "4/30/2020 2:07 PM",
+          "docket_number": "20CRA00939",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Criminal Damaging",
+          "counts": "1",
+          "offense_date": "4/30/2020 2:07 PM",
+          "docket_number": "20CRB01328",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Criminal Damaging",
+          "counts": "1",
+          "offense_date": "4/30/2020 2:07 PM",
+          "docket_number": "20CRB01355",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Aggravated Burglary",
+          "counts": "1",
+          "offense_date": "4/30/2020 2:07 PM",
+          "docket_number": "20CRA01354",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Trafficking in Drugs",
+          "counts": "1",
+          "offense_date": "10/11/2018 3:31 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "9",
+          "description": "Carrying Concealed Weapon",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "8",
+          "description": "OVI",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "7",
+          "description": "Improperly Handling Firearm in Motor Vehicle",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "6",
+          "description": "Drug Possession",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Drug Possession",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "Drug Possession",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Trafficking in Drugs",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Trafficking in Drugs",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Trafficking in Drugs",
+          "counts": "1",
+          "offense_date": "9/4/2018 7:27 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Carrying Concealed Weapon",
+          "counts": "1",
+          "offense_date": "11/17/2017 7:26 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "Improper Handling Firearms in Vehicle",
+          "counts": "1",
+          "offense_date": "11/17/2017 7:26 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Possession of Controlled Substance",
+          "counts": "1",
+          "offense_date": "11/17/2017 7:26 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Operating Vehicle Under the Influence of Alcohol or Drugs - OVI",
+          "counts": "1",
+          "offense_date": "11/17/2017 7:26 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "TRAFFICKING IN DRUGS-PREPARE",
+          "counts": "1",
+          "offense_date": "11/17/2017 7:26 PM",
+          "docket_number": "17CR097050",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "9",
+          "description": "Seatbelt - Driver",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17TRC02472",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "8",
+          "description": "Speed",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17TRC02472",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "7",
+          "description": "OVI",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17TRC02472",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "6",
+          "description": "Improper Handling Firearms in Vehicle",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17CRA01403",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Trafficking in Drugs",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17CRA01403",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "POSSESSION OF DRUGS MARIJUANA",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17CRB01404",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "POSSESSION OF DRUGS COCAINE",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17CRA01403",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "POSSESSION OF DRUGS HEROIN",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17CRA01403",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "POSSESSION OF DRUGS COCAINE",
+          "counts": "1",
+          "offense_date": "4/15/2017 2:40 AM",
+          "docket_number": "17CRA01403",
+          "crime_class": "",
+          "arresting_agency": ""
+        }
+      ],
+      "bonds": [
+        {
+          "bond_number": "2026-00011623",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2026-00011624",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2026-00011625",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2026-00011626",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2024-00011470",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$50,000.00"
+        },
+        {
+          "bond_number": "2024-00011645",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$50,000.00"
+        },
+        {
+          "bond_number": "2023-00006460",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$2,500.00"
+        },
+        {
+          "bond_number": "2023-00006514",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2023-00004913",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$10,000.00"
+        },
+        {
+          "bond_number": "2023-00003017",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$2,500.00"
+        },
+        {
+          "bond_number": "2018-00010574",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2017-00011525",
+          "bond_type": "Cash",
+          "bond_amount": "$50,000.00"
+        },
+        {
+          "bond_number": "2017-00003695",
+          "bond_type": "Personal",
+          "bond_amount": "$0.00"
+        }
+      ],
+      "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52907X?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C525WBI?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52028B?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51W3HX?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51V39X?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51TWON?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C513AUO?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50PPCP?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50OQ7H?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50HD95?type=Detail"
+      ],
+      "photo_ids": [
+        "1C52907X",
+        "1C525WBI",
+        "1C52028B",
+        "1C51W3HX",
+        "1C51V39X",
+        "1C51TWON",
+        "1C513AUO",
+        "1C50PPCP",
+        "1C50OQ7H",
+        "1C50HD95"
+      ],
+      "subject_number": "129117",
+      "scraped_at": "2026-12-09T02:39:27.225951Z"
+    },
+    {
       "booking_id": "e718555fa320",
       "inmate_id": "-652369",
       "name": "APONTE, ANGEL L",
@@ -405178,7 +406051,7 @@
         "SHR082XC"
       ],
       "subject_number": "61382",
-      "scraped_at": "2026-12-08T17:02:13.919447Z"
+      "scraped_at": "2026-12-09T02:38:59.587062Z"
     },
     {
       "booking_id": "374c43897da2",
@@ -410595,6 +411468,15 @@
       "charges": [
         {
           "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 3:57 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
           "description": "Witness-Testimony of Prisoner",
           "counts": "1",
           "offense_date": "6/2/2026 11:28 PM",
@@ -410614,6 +411496,11 @@
       ],
       "bonds": [
         {
+          "bond_number": "2026-00011608",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
           "bond_number": "2026-00005417",
           "bond_type": "None",
           "bond_amount": "$0.00"
@@ -410625,15 +411512,17 @@
         }
       ],
       "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWK3?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52N3VC?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52LIJQ?type=Detail"
       ],
       "photo_ids": [
+        "1C52RWK3",
         "1C52N3VC",
         "1C52LIJQ"
       ],
       "subject_number": "551081",
-      "scraped_at": "2026-06-05T23:51:44.936126Z"
+      "scraped_at": "2026-12-09T02:39:33.407292Z"
     },
     {
       "booking_id": "38f03e9a1a03",
@@ -426384,7 +427273,7 @@
         "1C52CM7A"
       ],
       "subject_number": "546805",
-      "scraped_at": "2026-12-08T17:02:41.974955Z"
+      "scraped_at": "2026-12-09T02:39:22.319032Z"
     },
     {
       "booking_id": "50612202bb70",
@@ -428410,11 +429299,6 @@
       ],
       "bonds": [
         {
-          "bond_number": "2026-00011571",
-          "bond_type": "Sentenced",
-          "bond_amount": "$0.00"
-        },
-        {
           "bond_number": "2026-00003150",
           "bond_type": "Cash/Surety",
           "bond_amount": "$50,000.00"
@@ -428429,7 +429313,7 @@
         "1C52LFSO"
       ],
       "subject_number": "551022",
-      "scraped_at": "2026-12-08T17:02:28.989109Z"
+      "scraped_at": "2026-12-09T02:39:11.770132Z"
     },
     {
       "booking_id": "eec3ba4dd82c",
@@ -434951,6 +435835,7 @@
         }
       ],
       "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWO3?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52K0OA?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52HM3V?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52CL6H?type=Detail",
@@ -434959,10 +435844,10 @@
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C524YZB?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51Z6MH?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51SI9K?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51N4GH?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51K6X6?type=Detail"
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C51N4GH?type=Detail"
       ],
       "photo_ids": [
+        "1C52RWO3",
         "1C52K0OA",
         "1C52HM3V",
         "1C52CL6H",
@@ -434971,11 +435856,10 @@
         "1C524YZB",
         "1C51Z6MH",
         "1C51SI9K",
-        "1C51N4GH",
-        "1C51K6X6"
+        "1C51N4GH"
       ],
       "subject_number": "71204",
-      "scraped_at": "2026-12-08T17:02:24.431491Z"
+      "scraped_at": "2026-12-09T02:39:05.789505Z"
     },
     {
       "booking_id": "07aadc81da41",
@@ -498233,7 +499117,7 @@
       "inmate_id": "-699821",
       "name": "HAMILTON, JONATHAN R",
       "dob": "10/02/1988",
-      "age": "37",
+      "age": "38",
       "gender": "Male",
       "race": "White",
       "height": "6' 3\"",
@@ -498250,6 +499134,24 @@
       "total_bond": "$0.00",
       "total_bail": "$0.00",
       "charges": [
+        {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 7:19 PM",
+          "docket_number": "26CR001397",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "9",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "8/6/2026 11:37 PM",
+          "docket_number": "26CRB00504",
+          "crime_class": "Lorain County Sheriff's Office",
+          "arresting_agency": ""
+        },
         {
           "number": "8",
           "description": "Theft-All Other",
@@ -498388,39 +499290,9 @@
       ],
       "bonds": [
         {
-          "bond_number": "2026-00007183",
-          "bond_type": "Cash/Surety",
-          "bond_amount": "$10,000.00"
-        },
-        {
-          "bond_number": "2026-00007184",
-          "bond_type": "Cash/Surety",
-          "bond_amount": "$10,000.00"
-        },
-        {
-          "bond_number": "2026-00007185",
-          "bond_type": "Cash/Surety",
-          "bond_amount": "$10,000.00"
-        },
-        {
-          "bond_number": "2026-00007186",
-          "bond_type": "Cash/Surety",
-          "bond_amount": "$10,000.00"
-        },
-        {
-          "bond_number": "2026-00007187",
-          "bond_type": "Cash/Surety",
-          "bond_amount": "$2,500.00"
-        },
-        {
-          "bond_number": "2026-00007192",
-          "bond_type": "Cash/Surety",
-          "bond_amount": "$10,000.00"
-        },
-        {
-          "bond_number": "2026-00007193",
-          "bond_type": "Cash/Surety",
-          "bond_amount": "$10,000.00"
+          "bond_number": "2026-00011615",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
         },
         {
           "bond_number": "2026-00005119",
@@ -498458,7 +499330,7 @@
         "SHR08NAS"
       ],
       "subject_number": "85433",
-      "scraped_at": "2026-07-25T23:44:37.422444Z"
+      "scraped_at": "2026-12-09T02:39:10.344439Z"
     },
     {
       "booking_id": "0218d7d6b255",
@@ -509038,6 +509910,231 @@
       "scraped_at": "2026-09-22T23:01:20.739718Z"
     },
     {
+      "booking_id": "298ca80e6840",
+      "inmate_id": "-756326",
+      "name": "WEAVER, ANTHONY O",
+      "dob": "11/28/1993",
+      "age": "33",
+      "gender": "Male",
+      "race": "Black/African American",
+      "height": "5' 11\"",
+      "weight": "185.0 lbs",
+      "address": "CLEVELAND, Ohio",
+      "in_custody": "Yes",
+      "housing_facility": "Lorain County Jail",
+      "booking_date": "2/1/2017 12:16 AM",
+      "booking_date_raw": "2/1/2017 12:16 AM",
+      "release_date": "2/14/2017 7:31 AM",
+      "booking_origin": "Lorain County Sheriff's Office",
+      "prisoner_type": "Committed",
+      "classification": "",
+      "total_bond": "$0.00",
+      "total_bail": "$0.00",
+      "charges": [
+        {
+          "number": "1",
+          "description": "PROBATION VIOLATION",
+          "counts": "1",
+          "offense_date": "12/8/2026 5:00 PM",
+          "docket_number": "24CR112361",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "8/5/2026 11:46 PM",
+          "docket_number": "24CR112361",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "2/4/2026 1:37 AM",
+          "docket_number": "24CR112361",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "POSSESSION OF DRUGS COCAINE",
+          "counts": "1",
+          "offense_date": "11/13/2024 1:33 AM",
+          "docket_number": "24CR112361",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "POSSESSION OF A FENTANYL RELATED COMPOUND >1 GRAMS UNIT DOSES >5 GRAMS",
+          "counts": "1",
+          "offense_date": "11/13/2024 1:33 AM",
+          "docket_number": "24CR112361",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Illegal Conveyance Weapons, Drugs, Prohibited Items on Grounds",
+          "counts": "1",
+          "offense_date": "11/13/2024 1:33 AM",
+          "docket_number": "24CR112361",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Contempt of Court",
+          "counts": "1",
+          "offense_date": "6/1/2017 7:09 PM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Willful/Wanton Disregard of Safety - On Streets",
+          "counts": "1",
+          "offense_date": "3/23/2017 5:46 PM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "Stopping After Accident - Public Roadway",
+          "counts": "1",
+          "offense_date": "3/23/2017 5:46 PM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Driving Under Suspension - All Other Suspensions",
+          "counts": "1",
+          "offense_date": "3/23/2017 5:46 PM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Obstructing Official Business",
+          "counts": "1",
+          "offense_date": "3/23/2017 5:46 PM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Failure to Comply with Order or Signal",
+          "counts": "1",
+          "offense_date": "3/23/2017 5:46 PM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "5",
+          "description": "Willful/Wanton Disregard of Safety - On Streets",
+          "counts": "1",
+          "offense_date": "2/1/2017 12:29 AM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "4",
+          "description": "Stopping After Accident - Public Roadway",
+          "counts": "1",
+          "offense_date": "2/1/2017 12:29 AM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "3",
+          "description": "Driving Under Suspension - All Other Suspensions",
+          "counts": "1",
+          "offense_date": "2/1/2017 12:29 AM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Obstructing Official Business",
+          "counts": "1",
+          "offense_date": "2/1/2017 12:29 AM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "Resisting Arrest",
+          "counts": "1",
+          "offense_date": "2/1/2017 12:29 AM",
+          "docket_number": "16CR093962",
+          "crime_class": "",
+          "arresting_agency": ""
+        }
+      ],
+      "bonds": [
+        {
+          "bond_number": "2026-00007676",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2017-00005210",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2017-00002885",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
+          "bond_number": "2017-00001124",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        }
+      ],
+      "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWMA?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52OT83?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52K3EU?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C529G4G?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50CYR2?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50A088?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C507X8V?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09TW4?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09TW6?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09TW5?type=Detail"
+      ],
+      "photo_ids": [
+        "1C52RWMA",
+        "1C52OT83",
+        "1C52K3EU",
+        "1C529G4G",
+        "1C50CYR2",
+        "1C50A088",
+        "1C507X8V",
+        "SHR09TW4",
+        "SHR09TW6",
+        "SHR09TW5"
+      ],
+      "subject_number": "145121",
+      "scraped_at": "2026-12-09T02:39:31.598291Z"
+    },
+    {
       "booking_id": "d0ac89d52545",
       "inmate_id": "-1558605",
       "name": "PATTERSON, JADA S",
@@ -509110,7 +510207,7 @@
       "gender": "Male",
       "race": "White",
       "height": "5' 8\"",
-      "weight": "",
+      "weight": "165.0 lbs",
       "address": "GRAFTON, Ohio 44044",
       "in_custody": "Yes",
       "housing_facility": "Lorain County Jail",
@@ -509123,6 +510220,15 @@
       "total_bond": "$0.00",
       "total_bail": "$0.00",
       "charges": [
+        {
+          "number": "1",
+          "description": "Acts in contempt of court",
+          "counts": "1",
+          "offense_date": "12/8/2026 5:26 PM",
+          "docket_number": "26CR000959",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
         {
           "number": "1",
           "description": "Witness-Testimony of Prisoner",
@@ -509153,6 +510259,11 @@
       ],
       "bonds": [
         {
+          "bond_number": "2026-00011611",
+          "bond_type": "None",
+          "bond_amount": "$0.00"
+        },
+        {
           "bond_number": "2026-00005419",
           "bond_type": "None",
           "bond_amount": "$0.00"
@@ -509174,7 +510285,7 @@
         "1C52ITDD"
       ],
       "subject_number": "549686",
-      "scraped_at": "2026-06-06T23:49:29.637269Z"
+      "scraped_at": "2026-12-09T02:39:21.542086Z"
     },
     {
       "booking_id": "cfb9a16a74b4",
@@ -510657,10 +511768,14 @@
           "bond_amount": "$5,000.00"
         }
       ],
-      "mugshots": [],
-      "photo_ids": [],
+      "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWQA?type=Detail"
+      ],
+      "photo_ids": [
+        "1C52RWQA"
+      ],
       "subject_number": "554170",
-      "scraped_at": "2026-12-08T17:02:41.202311Z"
+      "scraped_at": "2026-12-09T02:39:20.079085Z"
     },
     {
       "booking_id": "3b4270a2af48",
@@ -510722,7 +511837,7 @@
       "mugshots": [],
       "photo_ids": [],
       "subject_number": "554167",
-      "scraped_at": "2026-12-08T17:02:48.084240Z"
+      "scraped_at": "2026-12-09T02:39:29.374610Z"
     },
     {
       "booking_id": "1e0b15327491",
@@ -512449,7 +513564,7 @@
         "1C52RUZM"
       ],
       "subject_number": "20973",
-      "scraped_at": "2026-12-08T17:02:36.596025Z"
+      "scraped_at": "2026-12-09T02:39:16.889203Z"
     },
     {
       "booking_id": "49515bf80279",
@@ -512497,7 +513612,7 @@
         "1C52RVL9"
       ],
       "subject_number": "554164",
-      "scraped_at": "2026-12-08T17:02:19.659169Z"
+      "scraped_at": "2026-12-09T02:39:02.593022Z"
     },
     {
       "booking_id": "b1fe0248b721",
@@ -512545,7 +513660,7 @@
         "1C52RVKE"
       ],
       "subject_number": "554163",
-      "scraped_at": "2026-12-08T17:02:42.667352Z"
+      "scraped_at": "2026-12-09T02:39:23.014172Z"
     },
     {
       "booking_id": "f14331cdaec8",
@@ -512587,7 +513702,7 @@
         "1C52RUWP"
       ],
       "subject_number": "35623",
-      "scraped_at": "2026-12-08T17:02:23.402899Z"
+      "scraped_at": "2026-12-09T02:39:04.877392Z"
     },
     {
       "booking_id": "dffb31341d1a",
@@ -512638,7 +513753,7 @@
         "1C52RUPW"
       ],
       "subject_number": "554153",
-      "scraped_at": "2026-12-08T17:02:14.592490Z"
+      "scraped_at": "2026-12-09T02:39:00.254261Z"
     },
     {
       "booking_id": "62eaa08358df",
@@ -512686,7 +513801,7 @@
         "1C52RV8T"
       ],
       "subject_number": "554161",
-      "scraped_at": "2026-12-08T17:02:13.149376Z"
+      "scraped_at": "2026-12-09T02:38:58.830434Z"
     },
     {
       "booking_id": "a1dd0fad76c7",
@@ -512734,7 +513849,7 @@
         "1C52RV5H"
       ],
       "subject_number": "554160",
-      "scraped_at": "2026-12-08T17:02:34.279891Z"
+      "scraped_at": "2026-12-09T02:39:16.189007Z"
     },
     {
       "booking_id": "6955d91b4966",
@@ -514912,7 +516027,7 @@
         "1C52RUJ6"
       ],
       "subject_number": "554151",
-      "scraped_at": "2026-12-08T17:02:25.270882Z"
+      "scraped_at": "2026-12-09T02:39:07.209708Z"
     },
     {
       "booking_id": "81ab0540dfe2",
@@ -514960,7 +516075,7 @@
         "1C52RUOI"
       ],
       "subject_number": "554152",
-      "scraped_at": "2026-12-08T17:02:48.826419Z"
+      "scraped_at": "2026-12-09T02:39:30.838689Z"
     },
     {
       "booking_id": "5a165afd9fad",
@@ -518710,11 +519825,20 @@
       "total_bail": "$0.00",
       "charges": [
         {
+          "number": "2",
+          "description": "Criminal Trespass",
+          "counts": "1",
+          "offense_date": "12/8/2026 12:04 PM",
+          "docket_number": "26CRB02975",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
           "number": "1",
           "description": "Criminal Trespass",
           "counts": "1",
           "offense_date": "12/7/2026 7:37 PM",
-          "docket_number": "",
+          "docket_number": "26CRB02963",
           "crime_class": "",
           "arresting_agency": ""
         },
@@ -519131,6 +520255,11 @@
           "bond_amount": "$250.00"
         },
         {
+          "bond_number": "2026-00011602",
+          "bond_type": "Sentenced",
+          "bond_amount": "$0.00"
+        },
+        {
           "bond_number": "2026-00011484",
           "bond_type": "10% or Cash Surety",
           "bond_amount": "$250.00"
@@ -519256,7 +520385,7 @@
         "1C5237S0"
       ],
       "subject_number": "3278",
-      "scraped_at": "2026-12-08T17:02:50.781640Z"
+      "scraped_at": "2026-12-09T02:39:32.657899Z"
     },
     {
       "booking_id": "1c122ef9ba13",
@@ -594791,29 +595920,29 @@
       "mugshots": [
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RV9S?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C50HDEJ?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPL?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPV?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KQ3?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KQ2?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPV?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPU?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPL?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPP?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KQ1?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPZ?type=Detail"
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPU?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR07KPS?type=Detail"
       ],
       "photo_ids": [
         "1C52RV9S",
         "1C50HDEJ",
-        "SHR07KPL",
+        "SHR07KPV",
         "SHR07KQ3",
         "SHR07KQ2",
-        "SHR07KPV",
-        "SHR07KPU",
+        "SHR07KPL",
         "SHR07KPP",
         "SHR07KQ1",
-        "SHR07KPZ"
+        "SHR07KPU",
+        "SHR07KPS"
       ],
       "subject_number": "36055",
-      "scraped_at": "2026-12-08T17:02:47.388448Z"
+      "scraped_at": "2026-12-09T02:39:28.678716Z"
     },
     {
       "booking_id": "979c8def540f",
@@ -653836,7 +654965,7 @@
         "1C528TIO"
       ],
       "subject_number": "545069",
-      "scraped_at": "2026-12-08T17:02:27.541928Z"
+      "scraped_at": "2026-12-09T02:39:09.590808Z"
     },
     {
       "booking_id": "282c5b9d6ac0",
@@ -702653,11 +703782,6 @@
           "bond_amount": "$750.00"
         },
         {
-          "bond_number": "2026-00011586",
-          "bond_type": "Cash/Surety",
-          "bond_amount": "$1,000.00"
-        },
-        {
           "bond_number": "2020-00001162",
           "bond_type": "Sentenced",
           "bond_amount": "$0.00"
@@ -702695,7 +703819,7 @@
         "1C506SXT"
       ],
       "subject_number": "140260",
-      "scraped_at": "2026-12-08T17:02:26.082407Z"
+      "scraped_at": "2026-12-09T02:39:07.955561Z"
     },
     {
       "booking_id": "04aa526e390d",
@@ -717191,11 +718315,11 @@
       "inmate_id": "-1563881",
       "name": "PATEL, GAUTAM J",
       "dob": "06/21/1986",
-      "age": "39",
+      "age": "40",
       "gender": "Male",
       "race": "Asian",
       "height": "5' 11\"",
-      "weight": "195.0 lbs",
+      "weight": "197.0 lbs",
       "address": "SHEFFIELD VILLAGE, Ohio 44054",
       "in_custody": "Yes",
       "housing_facility": "Lorain County Jail",
@@ -717208,6 +718332,33 @@
       "total_bond": "$0.00",
       "total_bail": "$0.00",
       "charges": [
+        {
+          "number": "3",
+          "description": "OVI - Blood .08 - .169%",
+          "counts": "1",
+          "offense_date": "12/8/2026 1:20 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "2",
+          "description": "Open Container",
+          "counts": "1",
+          "offense_date": "12/8/2026 1:20 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
+          "number": "1",
+          "description": "OVI",
+          "counts": "1",
+          "offense_date": "12/8/2026 1:20 PM",
+          "docket_number": "",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
         {
           "number": "4",
           "description": "Additional Restrictions on Driving on Left Side of Road",
@@ -717292,21 +718443,38 @@
       ],
       "bonds": [
         {
+          "bond_number": "2026-00011603",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$1,000.00"
+        },
+        {
+          "bond_number": "2026-00011604",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$250.00"
+        },
+        {
+          "bond_number": "2026-00011605",
+          "bond_type": "Cash/Surety",
+          "bond_amount": "$1,000.00"
+        },
+        {
           "bond_number": "2026-00003937",
           "bond_type": "Sentenced",
           "bond_amount": "$0.00"
         }
       ],
       "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52RWK2?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52M1NS?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52JK4I?type=Detail"
       ],
       "photo_ids": [
+        "1C52RWK2",
         "1C52M1NS",
         "1C52JK4I"
       ],
       "subject_number": "550119",
-      "scraped_at": "2026-04-25T23:56:45.535792Z"
+      "scraped_at": "2026-12-09T02:39:20.810092Z"
     },
     {
       "booking_id": "611627036b06",
