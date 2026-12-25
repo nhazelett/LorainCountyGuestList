@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:38:40.516279Z",
+  "last_updated": "2026-12-25T22:12:34.306507Z",
   "total": 4578,
   "bookings": [
     {
@@ -28753,7 +28753,7 @@
         "SHR07RJP"
       ],
       "subject_number": "44552",
-      "scraped_at": "2026-12-25T17:38:34.012617Z"
+      "scraped_at": "2026-12-25T22:12:28.385348Z"
     },
     {
       "booking_id": "f36f5d2544f0",
@@ -33619,7 +33619,7 @@
         "1C51G3N5"
       ],
       "subject_number": "6429",
-      "scraped_at": "2026-12-25T17:38:27.723342Z"
+      "scraped_at": "2026-12-25T22:12:22.562029Z"
     },
     {
       "booking_id": "3468743808a9",
@@ -77526,7 +77526,7 @@
         "1C51PZZT"
       ],
       "subject_number": "30884",
-      "scraped_at": "2026-12-25T17:38:00.136762Z"
+      "scraped_at": "2026-12-25T22:11:57.913099Z"
     },
     {
       "booking_id": "127c0846ab62",
@@ -112955,7 +112955,7 @@
         "1C527AP4"
       ],
       "subject_number": "544338",
-      "scraped_at": "2026-12-25T17:38:39.666879Z"
+      "scraped_at": "2026-12-25T22:12:33.529288Z"
     },
     {
       "booking_id": "066979c3d629",
@@ -126157,7 +126157,7 @@
         "1C52P1GD"
       ],
       "subject_number": "552741",
-      "scraped_at": "2026-12-25T17:38:36.374488Z"
+      "scraped_at": "2026-12-25T22:12:30.456580Z"
     },
     {
       "booking_id": "a0064d02dc48",
@@ -131259,11 +131259,20 @@
       "total_bail": "$0.00",
       "charges": [
         {
+          "number": "1",
+          "description": "Permitting Drug Abuse",
+          "counts": "1",
+          "offense_date": "12/25/2026 4:24 PM",
+          "docket_number": "26CRB03406",
+          "crime_class": "",
+          "arresting_agency": ""
+        },
+        {
           "number": "2",
           "description": "Drug Paraphernalia",
           "counts": "1",
           "offense_date": "8/13/2026 9:27 AM",
-          "docket_number": "",
+          "docket_number": "26CRB02348",
           "crime_class": "",
           "arresting_agency": ""
         },
@@ -131272,12 +131281,17 @@
           "description": "Possession of Controlled Substance",
           "counts": "1",
           "offense_date": "8/13/2026 9:27 AM",
-          "docket_number": "",
+          "docket_number": "26CRA02347",
           "crime_class": "",
           "arresting_agency": ""
         }
       ],
       "bonds": [
+        {
+          "bond_number": "2026-00012097",
+          "bond_type": "10% or Cash Surety",
+          "bond_amount": "$1,000.00"
+        },
         {
           "bond_number": "2026-00007923",
           "bond_type": "None",
@@ -131285,31 +131299,31 @@
         }
       ],
       "mugshots": [
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52SBEV?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/1C52OZVS?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BI1?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHW?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHU?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BI1?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BI0?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHZ?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHU?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHT?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHS?type=Detail",
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHZ?type=Detail",
         "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHY?type=Detail",
-        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHX?type=Detail"
+        "https://loraincooh-wii.publicsafety.tylerapp.com/Default/Inmate/Photo/SHR09BHS?type=Detail"
       ],
       "photo_ids": [
+        "1C52SBEV",
         "1C52OZVS",
-        "SHR09BI1",
         "SHR09BHW",
-        "SHR09BHU",
+        "SHR09BI1",
         "SHR09BI0",
-        "SHR09BHZ",
+        "SHR09BHU",
         "SHR09BHT",
-        "SHR09BHS",
+        "SHR09BHZ",
         "SHR09BHY",
-        "SHR09BHX"
+        "SHR09BHS"
       ],
       "subject_number": "113331",
-      "scraped_at": "2026-08-16T23:47:12.615301Z"
+      "scraped_at": "2026-12-25T22:12:08.614264Z"
     },
     {
       "booking_id": "6dde4625fc91",
@@ -138410,7 +138424,7 @@
         "1C5273AU"
       ],
       "subject_number": "544247",
-      "scraped_at": "2026-12-25T17:38:00.897875Z"
+      "scraped_at": "2026-12-25T22:11:58.593750Z"
     },
     {
       "booking_id": "adcc3a5b9188",
@@ -150031,7 +150045,7 @@
         "1C52F1CP"
       ],
       "subject_number": "547922",
-      "scraped_at": "2026-12-25T17:38:04.760154Z"
+      "scraped_at": "2026-12-25T22:12:02.219705Z"
     },
     {
       "booking_id": "8c941eff8966",
@@ -162018,7 +162032,7 @@
         "SHR09N64"
       ],
       "subject_number": "130776",
-      "scraped_at": "2026-12-25T17:37:58.238139Z"
+      "scraped_at": "2026-12-25T22:11:56.494858Z"
     },
     {
       "booking_id": "612b9036f033",
@@ -166081,7 +166095,7 @@
         "SHR08HZZ"
       ],
       "subject_number": "80216",
-      "scraped_at": "2026-12-25T17:38:30.962074Z"
+      "scraped_at": "2026-12-25T22:12:25.312262Z"
     },
     {
       "booking_id": "0c32f10ba7a9",
@@ -180664,7 +180678,7 @@
         "1C5261UG"
       ],
       "subject_number": "505355",
-      "scraped_at": "2026-12-25T17:38:38.095480Z"
+      "scraped_at": "2026-12-25T22:12:32.141641Z"
     },
     {
       "booking_id": "86fa86db3b98",
@@ -188029,7 +188043,7 @@
         "SHR06JQR"
       ],
       "subject_number": "1439",
-      "scraped_at": "2026-12-25T17:38:24.421219Z"
+      "scraped_at": "2026-12-25T22:12:17.858641Z"
     },
     {
       "booking_id": "87b971f94be5",
@@ -197177,7 +197191,7 @@
         "1C52F89F"
       ],
       "subject_number": "548013",
-      "scraped_at": "2026-12-25T17:38:22.207384Z"
+      "scraped_at": "2026-12-25T22:12:16.494504Z"
     },
     {
       "booking_id": "eb11a8cef9fa",
@@ -199756,7 +199770,7 @@
         "1C515C6B"
       ],
       "subject_number": "522965",
-      "scraped_at": "2026-12-25T17:38:08.586814Z"
+      "scraped_at": "2026-12-25T22:12:06.468033Z"
     },
     {
       "booking_id": "7f380ff794c5",
@@ -282266,7 +282280,7 @@
         "1C515PMU"
       ],
       "subject_number": "8411",
-      "scraped_at": "2026-12-25T17:38:40.515108Z"
+      "scraped_at": "2026-12-25T22:12:34.305266Z"
     },
     {
       "booking_id": "62d8443619b3",
@@ -327226,7 +327240,7 @@
         "1C524XMD"
       ],
       "subject_number": "543124",
-      "scraped_at": "2026-12-25T17:38:31.723313Z"
+      "scraped_at": "2026-12-25T22:12:26.286113Z"
     },
     {
       "booking_id": "15d5d3bebcd7",
@@ -372297,7 +372311,7 @@
         "1C50BG8U"
       ],
       "subject_number": "500696",
-      "scraped_at": "2026-12-25T17:38:16.760891Z"
+      "scraped_at": "2026-12-25T22:12:12.057648Z"
     },
     {
       "booking_id": "63dbbeea7577",
@@ -384943,7 +384957,7 @@
         "1C52D926"
       ],
       "subject_number": "36011",
-      "scraped_at": "2026-12-25T17:38:20.147014Z"
+      "scraped_at": "2026-12-25T22:12:14.921550Z"
     },
     {
       "booking_id": "e3ab8140ab69",
@@ -411989,7 +412003,7 @@
         "1C51UNXR"
       ],
       "subject_number": "518135",
-      "scraped_at": "2026-12-25T17:38:16.001298Z"
+      "scraped_at": "2026-12-25T22:12:11.369659Z"
     },
     {
       "booking_id": "5fda9dacc993",
@@ -413790,7 +413804,7 @@
         "SHR06N5C"
       ],
       "subject_number": "3088",
-      "scraped_at": "2026-12-25T17:38:33.247051Z"
+      "scraped_at": "2026-12-25T22:12:27.654682Z"
     },
     {
       "booking_id": "e718555fa320",
@@ -414350,7 +414364,7 @@
         "1C523Z6H"
       ],
       "subject_number": "542677",
-      "scraped_at": "2026-12-25T17:38:05.546473Z"
+      "scraped_at": "2026-12-25T22:12:03.486459Z"
     },
     {
       "booking_id": "3a4b42a801b3",
@@ -430430,7 +430444,7 @@
         "SHR08SOR"
       ],
       "subject_number": "91312",
-      "scraped_at": "2026-12-25T17:38:37.153988Z"
+      "scraped_at": "2026-12-25T22:12:31.302269Z"
     },
     {
       "booking_id": "4f9193102974",
@@ -438008,7 +438022,7 @@
         "SHR08CLA"
       ],
       "subject_number": "74654",
-      "scraped_at": "2026-12-25T17:38:07.017845Z"
+      "scraped_at": "2026-12-25T22:12:04.812262Z"
     },
     {
       "booking_id": "59c1c14fc746",
@@ -445999,7 +446013,7 @@
         "1C50TMGB"
       ],
       "subject_number": "516465",
-      "scraped_at": "2026-12-25T17:38:18.313238Z"
+      "scraped_at": "2026-12-25T22:12:13.466043Z"
     },
     {
       "booking_id": "3af0dbd4c028",
@@ -492047,7 +492061,7 @@
         "1C52BB3O"
       ],
       "subject_number": "546254",
-      "scraped_at": "2026-12-25T17:38:29.170248Z"
+      "scraped_at": "2026-12-25T22:12:23.866852Z"
     },
     {
       "booking_id": "7338c2bdeafb",
@@ -492888,7 +492902,7 @@
         "SHR06SWB"
       ],
       "subject_number": "6910",
-      "scraped_at": "2026-12-25T17:38:11.529164Z"
+      "scraped_at": "2026-12-25T22:12:07.946011Z"
     },
     {
       "booking_id": "80a2650ffa8f",
@@ -520280,7 +520294,7 @@
         "1C52BJCL"
       ],
       "subject_number": "546357",
-      "scraped_at": "2026-12-25T17:38:01.648161Z"
+      "scraped_at": "2026-12-25T22:11:59.281773Z"
     },
     {
       "booking_id": "edfe99d9fe6d",
@@ -534199,7 +534213,7 @@
         "SHR07O3P"
       ],
       "subject_number": "40134",
-      "scraped_at": "2026-12-25T17:38:04.001777Z"
+      "scraped_at": "2026-12-25T22:12:01.494553Z"
     },
     {
       "booking_id": "64e3fb151db0",
@@ -549631,15 +549645,15 @@
       "height": "5' 11\"",
       "weight": "230.0 lbs",
       "address": "AVON, Ohio 44011",
-      "in_custody": "Yes",
-      "housing_facility": "Lorain County Jail",
+      "in_custody": "",
+      "housing_facility": "",
       "booking_date": "12/25/2026 3:24 AM",
       "booking_date_raw": "12/25/2026 3:24 AM",
-      "release_date": "",
+      "release_date": "12/25/2026 4:08 PM",
       "booking_origin": "Avon Police Department",
       "prisoner_type": "New Arrest",
-      "classification": "MINIMUM",
-      "total_bond": "$1,750.00",
+      "classification": "",
+      "total_bond": "$0.00",
       "total_bail": "$0.00",
       "charges": [
         {
@@ -549680,7 +549694,7 @@
         "1C52SB8E"
       ],
       "subject_number": "554398",
-      "scraped_at": "2026-12-25T17:38:03.099359Z"
+      "scraped_at": "2026-12-25T22:12:00.771957Z"
     },
     {
       "booking_id": "731d68435915",
@@ -549731,7 +549745,7 @@
         "1C52SB2F"
       ],
       "subject_number": "554397",
-      "scraped_at": "2026-12-25T17:38:26.823289Z"
+      "scraped_at": "2026-12-25T22:12:21.425367Z"
     },
     {
       "booking_id": "a020a16fc0f7",
@@ -549779,7 +549793,7 @@
         "1C52SAK5"
       ],
       "subject_number": "40748",
-      "scraped_at": "2026-12-25T17:38:17.490097Z"
+      "scraped_at": "2026-12-25T22:12:12.722796Z"
     },
     {
       "booking_id": "d368431183a8",
@@ -549830,7 +549844,7 @@
         "1C52SAXI"
       ],
       "subject_number": "554393",
-      "scraped_at": "2026-12-25T17:37:59.231964Z"
+      "scraped_at": "2026-12-25T22:11:57.134400Z"
     },
     {
       "booking_id": "b5c03e0f2e5b",
@@ -549872,7 +549886,7 @@
         "1C52SAH8"
       ],
       "subject_number": "554388",
-      "scraped_at": "2026-12-25T17:38:32.422749Z"
+      "scraped_at": "2026-12-25T22:12:26.910214Z"
     },
     {
       "booking_id": "c1052025a1da",
@@ -549934,7 +549948,7 @@
         "1C52SATI"
       ],
       "subject_number": "554392",
-      "scraped_at": "2026-12-25T17:38:07.746946Z"
+      "scraped_at": "2026-12-25T22:12:05.485917Z"
     },
     {
       "booking_id": "c39306e3d35d",
@@ -550725,7 +550739,7 @@
         "1C52SACF"
       ],
       "subject_number": "554387",
-      "scraped_at": "2026-12-25T17:38:02.373607Z"
+      "scraped_at": "2026-12-25T22:11:59.974925Z"
     },
     {
       "booking_id": "f39f26e3d0ca",
@@ -550773,7 +550787,7 @@
         "1C52S9TR"
       ],
       "subject_number": "554381",
-      "scraped_at": "2026-12-25T17:38:15.245068Z"
+      "scraped_at": "2026-12-25T22:12:10.687353Z"
     },
     {
       "booking_id": "6f5c7d5b57ea",
@@ -550851,7 +550865,7 @@
         "1C52SA9U"
       ],
       "subject_number": "554384",
-      "scraped_at": "2026-12-25T17:38:23.597342Z"
+      "scraped_at": "2026-12-25T22:12:17.130971Z"
     },
     {
       "booking_id": "52808923c85a",
@@ -550893,7 +550907,7 @@
         "1C52SA1W"
       ],
       "subject_number": "90891",
-      "scraped_at": "2026-12-25T17:38:28.425263Z"
+      "scraped_at": "2026-12-25T22:12:23.199869Z"
     },
     {
       "booking_id": "769ab986ec86",
@@ -551185,7 +551199,7 @@
         "1C52S91G"
       ],
       "subject_number": "554374",
-      "scraped_at": "2026-12-25T17:38:26.126654Z"
+      "scraped_at": "2026-12-25T22:12:20.770513Z"
     },
     {
       "booking_id": "2a723ae4162b",
@@ -551233,7 +551247,7 @@
         "1C52S9GB"
       ],
       "subject_number": "554378",
-      "scraped_at": "2026-12-25T17:38:09.318855Z"
+      "scraped_at": "2026-12-25T22:12:07.163503Z"
     },
     {
       "booking_id": "029152b13cff",
@@ -551292,7 +551306,7 @@
         "SHR098MZ"
       ],
       "subject_number": "109553",
-      "scraped_at": "2026-12-25T17:38:06.256251Z"
+      "scraped_at": "2026-12-25T22:12:04.117683Z"
     },
     {
       "booking_id": "0e7d8568189f",
@@ -573330,7 +573344,7 @@
         "1C51944K"
       ],
       "subject_number": "517869",
-      "scraped_at": "2026-12-25T17:38:13.631378Z"
+      "scraped_at": "2026-12-25T22:12:09.331964Z"
     },
     {
       "booking_id": "62d3bddb6904",
@@ -578062,7 +578076,7 @@
         "1C5102BL"
       ],
       "subject_number": "520266",
-      "scraped_at": "2026-12-25T17:38:35.606210Z"
+      "scraped_at": "2026-12-25T22:12:29.781416Z"
     },
     {
       "booking_id": "622650ec5e6e",
@@ -588914,7 +588928,7 @@
         "1C52I1BP"
       ],
       "subject_number": "549302",
-      "scraped_at": "2026-12-25T17:38:25.366903Z"
+      "scraped_at": "2026-12-25T22:12:20.086648Z"
     },
     {
       "booking_id": "3db9cb34cd35",
@@ -612655,7 +612669,7 @@
         "1C51R1I7"
       ],
       "subject_number": "62741",
-      "scraped_at": "2026-12-25T17:38:19.146884Z"
+      "scraped_at": "2026-12-25T22:12:14.209701Z"
     },
     {
       "booking_id": "9148b9f1fd3c",
@@ -618472,7 +618486,7 @@
         "1C5185YQ"
       ],
       "subject_number": "511353",
-      "scraped_at": "2026-12-25T17:38:38.877026Z"
+      "scraped_at": "2026-12-25T22:12:32.828555Z"
     },
     {
       "booking_id": "d368fcfe001c",
@@ -680964,7 +680978,7 @@
         "1C52HLLW"
       ],
       "subject_number": "549128",
-      "scraped_at": "2026-12-25T17:38:34.774520Z"
+      "scraped_at": "2026-12-25T22:12:29.068317Z"
     },
     {
       "booking_id": "2593a3e69ec1",
@@ -681979,7 +681993,7 @@
         "1C51LIAH"
       ],
       "subject_number": "514420",
-      "scraped_at": "2026-12-25T17:38:21.417614Z"
+      "scraped_at": "2026-12-25T22:12:15.815770Z"
     },
     {
       "booking_id": "dd13e4eccd01",
@@ -726311,7 +726325,7 @@
         "1C50R32K"
       ],
       "subject_number": "510613",
-      "scraped_at": "2026-12-25T17:38:30.129943Z"
+      "scraped_at": "2026-12-25T22:12:24.635075Z"
     },
     {
       "booking_id": "a9efa36bc3d5",
@@ -737306,7 +737320,7 @@
         "1C519XMS"
       ],
       "subject_number": "17825",
-      "scraped_at": "2026-12-25T17:38:14.517873Z"
+      "scraped_at": "2026-12-25T22:12:10.028142Z"
     },
     {
       "booking_id": "e0f4e0b633c3",
